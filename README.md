@@ -6,13 +6,13 @@ baseline.
 
 The study contributes three things:
 
-1. **A prompt evaluation** of text, point and box prompts, each with exact and with imprecise user input, on five datasets.
+1. **A prompt evaluation** of text, point and box prompts on five datasets, with points and boxes placed both exactly and imprecisely.
 2. **A prompt-selection protocol** that tells a user which prompt to use for a new kind of image: the one needing the least effort that is not clearly worse than the best.
 3. **A failure taxonomy** that sorts every failed prediction into one of eight rule-based classes, showing how each prompt fails.
 
 ## 1. Install
 
-Python 3.10 or newer.
+Python 3.10 or newer. `requirements.txt` lists the exact package versions the study was run with.
 
 ```bash
 git clone https://github.com/DarthQubit/F459_TermII_Team_09
@@ -65,7 +65,7 @@ and the weights (step 3). A run saves after every image and continues from there
 it is started again.
 
 ```bash
-python scripts/get_cmmd.py data/raw/cmmd                      # download the CMMD images used
+python scripts/get_cmmd.py data/raw/cmmd                      # download the CMMD images used (first place the two TCIA files listed in data/README.md)
 
 for d in cmmd dmid spect ph2 hc18; do                         # every prompt on every image
   python scripts/run_prompts.py $d medsam3 results/main/${d}_medsam3.csv
@@ -92,6 +92,9 @@ This is the exact command. It computes the result tables from the saved rows
 of step 4, in under a minute. It prints the main results table first and writes it
 to `results/tables/main.csv`, with the other tables next to it ([list](results/README.md)).
 
+In the Results table below, the Medical SAM3 rows are column `dice` of `main.csv`
+and the SAM 3 rows are column `dice_sam3` of `models.csv`.
+
 ## Results
 
 Mean Dice (overlap with the expert's mask, 0 to 1).
@@ -117,14 +120,14 @@ Mean Dice (overlap with the expert's mask, 0 to 1).
 - **Same protocol for both models:** the inference rules of the Medical SAM3 authors' evaluation code, so each model is tested as released.
 - **Points:** the public Medical SAM3 weights have no click decoder, so its points use SAM 3's click decoder.
 - **Selection protocol:** on unseen images text fails, points are moderate and boxes work, so the protocol recommends the box for mammography and for SPECT.
-- **Failure taxonomy:** text mostly marks the wrong place, clicks on mammograms leak or under-fill, clicks on SPECT fill the hollow of the heart wall, and 97 % of Medical SAM3's failures fit one of the eight classes.
+- **Failure taxonomy:** text most often marks the wrong place, clicks on mammograms leak or under-fill, clicks on SPECT fill the hollow of the heart wall, and 97 % of Medical SAM3's failures fit one of the eight classes.
 
 ## Method
 
 - **Prompts:** three fixed text phrases per kind of image; the ideal point is the target pixel farthest from its edge; the ideal box is the tightest box.
 - **Inference rules:** those of the Medical SAM3 evaluation code, for both models: the image is stretched to the square input, and the highest-scoring region above 0.1 confidence is the answer. A variant (image padded instead of stretched; box answered by the region that overlaps it most) was also run for Medical SAM3 and changes Dice by at most 0.044 (`results/tables/rules.csv`).
-- **Selection protocol:** recommend the lowest-effort prompt (text, then point, then box) whose calibration Dice is within 0.02 of the best one.
-- **Failure taxonomy:** every prediction with Dice below 0.8 gets the first class it matches: False alarm, Miss, Wrong target, Hollow filled, Leakage, Under-segmentation, Fragmentation, Boundary error.
+- **Selection protocol:** recommend the lowest-effort prompt (text, then point, then box) whose calibration Dice is within 0.02 of the best one, judged by a one-sided 95 % bootstrap lower bound on the difference.
+- **Failure taxonomy:** every prediction with Dice below 0.8, and every false alarm on a normal image, gets the first class it matches: False alarm, Miss, Wrong target, Hollow filled, Leakage, Under-segmentation, Fragmentation, Boundary error.
 
 ## Repository layout
 
