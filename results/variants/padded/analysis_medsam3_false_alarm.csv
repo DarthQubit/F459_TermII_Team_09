@@ -1,0 +1,4 @@
+modality,phrase,normal_test_images,false_alarm_rate
+mammography,breast mass,140,1.0
+mammography,mass,140,1.0
+mammography,tumor,140,0.8285714285714286
