@@ -1,0 +1,442 @@
+image_id,kind,view,n_mass_rows,mixed,findings,group,part
+IMG001,mass,MLOLT,2,False,"[(True, 1567.0, 3644.0), (True, 1461.0, 3102.0)]",IMG001,calibration
+IMG002,normal,MLORT,0,False,[],IMG002,test
+IMG003,normal,CCLT,0,False,[],IMG003,calibration
+IMG004,normal,CCRT,0,False,[],IMG004,calibration
+IMG005,normal,MLOLT,0,False,[],IMG005,calibration
+IMG006,normal,MLORT,0,False,[],IMG006,test
+IMG007,normal,CCLT,0,False,[],IMG007,calibration
+IMG008,mass,CCRT,1,False,"[(True, 3211.0, 3904.0)]",IMG008,calibration
+IMG009,normal,MLOLT,0,False,[],IMG009,test
+IMG010,mass,MLORT,1,False,"[(True, 3747.0, 4647.0)]",IMG010,calibration
+IMG011,mass,MLORT,2,False,"[(True, 3222.0, 2557.0), (True, 3242.0, 3802.0)]",IMG011,test
+IMG012,mass,CCRT,2,False,"[(True, 3356.0, 3002.0), (True, 3936.0, 2272.0)]",IMG012,test
+IMG013,normal,MLOLT,0,False,[],IMG013,calibration
+IMG014,mass,MLORT,1,False,"[(True, 3377.0, 2569.0)]",IMG014,calibration
+IMG015,mass,CCRT,1,False,"[(True, 4196.0, 2564.0)]",IMG015,test
+IMG016,normal,CCLT,0,False,[],IMG016,test
+IMG017,normal,MLOLT,0,False,[],IMG017,test
+IMG021,mass,MLOLT,1,False,"[(True, 1797.0, 3348.0)]",IMG021,test
+IMG024,mass,CCRT,1,True,"[(True, 4419.0, 2624.0), (False, 4516.0, 1918.0)]",IMG024,calibration
+IMG025,mass,MLORT,1,True,"[(True, 4308.0, 2799.0), (False, 4434.0, 2461.0)]",IMG025,test
+IMG026,mass,CCRT,1,False,"[(True, 3850.0, 4049.0)]",IMG026,test
+IMG027,mass,MLORT,1,False,"[(True, 4242.0, 4789.0)]",IMG027,calibration
+IMG030,mass,CCLT,2,False,"[(True, 448.0, 2320.0), (True, 1234.0, 2907.0)]",IMG030,test
+IMG031,mass,CCRT,1,False,"[(True, 3917.0, 3712.0)]",IMG031,calibration
+IMG032,mass,MLORT,1,False,"[(True, 3930.0, 3796.0)]",IMG032,test
+IMG033,mass,MLORT,1,False,"[(True, 4102.0, 3276.0)]",IMG033,test
+IMG034,mass,CCRT,1,False,"[(True, 3855.0, 2791.0)]",IMG034,test
+IMG035,normal,CCRT,0,False,[],IMG035,test
+IMG036,normal,MLORT,0,False,[],IMG036,calibration
+IMG039,mass,CCLT,1,False,"[(True, 516.0, 2946.0)]",IMG039,test
+IMG041,mass,MLORT,1,False,"[(True, 3345.0, 3020.0)]",IMG041,test
+IMG042,normal,CCLT,0,False,[],IMG042,test
+IMG043,mass,MLOLT,1,False,"[(True, 1058.0, 3514.0)]",IMG043,test
+IMG044,mass,CCLT,1,False,"[(True, 1184.0, 2859.0)]",IMG044,test
+IMG045,mass,CCLT,1,False,"[(True, 1552.0, 1695.0)]",IMG045,test
+IMG046,mass,CCRT,2,False,"[(True, 2312.0, 1330.0), (True, 3175.0, 2266.0)]",IMG046,test
+IMG047,normal,MLOLT,0,False,[],IMG047,test
+IMG048,mass,MLORT,2,False,"[(True, 2025.0, 2099.0), (True, 2439.0, 2286.0)]",IMG048,calibration
+IMG049,normal,CCLT,0,False,[],IMG049,test
+IMG050,normal,CCRT,0,False,[],IMG050,calibration
+IMG051,normal,MLOLT,0,False,[],IMG051,test
+IMG052,normal,MLORT,0,False,[],IMG052,test
+IMG053,mass,CCLT,1,False,"[(True, 1481.0, 3117.0)]",IMG053,test
+IMG054,mass,MLOLT,1,False,"[(True, 1985.0, 3402.0)]",IMG054,test
+IMG061,mass,MLOLT,2,False,"[(True, 1744.0, 3288.0), (True, 475.0, 2466.0)]",IMG061,calibration
+IMG063,mass,CCLT,1,False,"[(True, 731.0, 3615.0)]",IMG063,test
+IMG064,mass,MLOLT,1,False,"[(True, 818.0, 3326.0)]",IMG064,calibration
+IMG065,mass,CCLT,3,False,"[(True, 596.0, 2452.0), (True, 583.0, 2092.0), (True, 532.0, 1824.0)]",IMG065,calibration
+IMG066,mass,MLOLT,1,False,"[(True, 1192.0, 2545.0)]",IMG066,test
+IMG067,mass,CCLT,1,True,"[(True, 753.0, 3200.0), (False, 469.0, 3554.0)]",IMG067,test
+IMG068,mass,MLOLT,1,True,"[(True, 445.0, 3521.0), (False, 469.0, 35561.0)]",IMG068,test
+IMG069,mass,CCLT,1,False,"[(True, 1516.0, 2512.0)]",IMG069,test
+IMG070,mass,CCRT,1,False,"[(True, 2538.0, 2072.0)]",IMG070,test
+IMG071,mass,MLOLT,1,False,"[(True, 1666.0, 3541.0)]",IMG071,test
+IMG072,mass,MLORT,1,False,"[(True, 3314.0, 3021.0)]",IMG072,test
+IMG073,mass,CCRT,1,False,"[(True, 3469.0, 2481.0)]",IMG073,test
+IMG074,mass,MLORT,1,False,"[(True, 2802.0, 2637.0)]",IMG074,test
+IMG075,normal,CCLT,0,False,[],IMG075,calibration
+IMG076,mass,CCRT,1,False,"[(True, 4375.0, 1577.0)]",IMG076,test
+IMG077,normal,MLOLT,0,False,[],IMG077,test
+IMG078,mass,MLORT,1,False,"[(True, 3884.0, 1892.0)]",IMG078,calibration
+IMG086,mass,MLORT,1,False,"[(True, 3311.0, 2600.0)]",IMG086,test
+IMG089,mass,CCRT,1,False,"[(True, 4129.0, 3349.0)]",IMG089,calibration
+IMG090,mass,MLORT,1,False,"[(True, 4101.0, 3281.0)]",IMG090,test
+IMG091,normal,CCLT,0,False,[],IMG091,test
+IMG093,normal,MLOLT,0,False,[],IMG093,test
+IMG095,normal,MLOLT,0,False,[],IMG095,test
+IMG096,normal,CCLT,0,False,[],IMG096,test
+IMG097,mass,CCLT,1,False,"[(True, 2396.0, 3104.0)]",IMG097,test
+IMG098,normal,CCRT,0,False,[],IMG098,calibration
+IMG099,mass,MLOLT,1,False,"[(True, 2476.0, 3368.0)]",IMG099,test
+IMG100,normal,MLORT,0,False,[],IMG100,test
+IMG101,mass,CCRT,1,False,"[(True, 3580.0, 2685.0)]",IMG101,test
+IMG102,mass,MLORT,1,False,"[(True, 3440.0, 3816.0)]",IMG102,test
+IMG103,mass,CCRT,1,False,"[(True, 4118.0, 1880.0)]",IMG103,test
+IMG104,mass,MLORT,1,False,"[(True, 3919.0, 2421.0)]",IMG104,test
+IMG107,normal,CCLT,0,False,[],IMG107,test
+IMG108,mass,CCRT,1,False,"[(True, 3914.0, 3490.0)]",IMG108,test
+IMG109,normal,MLOLT,0,False,[],IMG109,test
+IMG110,mass,MLORT,1,False,"[(True, 4233.0, 4023.0)]",IMG110,test
+IMG111,mass,CCLT,1,False,"[(True, 924.0, 3514.0)]",IMG111,test
+IMG112,mass,MLOLT,1,False,"[(True, 879.0, 3412.0)]",IMG112,test
+IMG113,normal,CCLT,0,False,[],IMG113,calibration
+IMG114,mass,CCRT,2,True,"[(True, 4364.0, 3374.0), (False, 4216.0, 1843.0), (True, 3572.0, 3031.0)]",IMG114,test
+IMG115,normal,MLOLT,0,False,[],IMG115,test
+IMG116,mass,MLORT,3,True,"[(True, 3629.0, 2872.0), (False, 4217.0, 4444.0), (True, 3429.0, 4200.0), (True, 4284.0, 1336.0)]",IMG116,test
+IMG117,mass,CCRT,1,False,"[(True, 2779.0, 2613.0)]",IMG117,calibration
+IMG118,mass,MLORT,1,False,"[(True, 3092.0, 4331.0)]",IMG118,test
+IMG119,normal,CCLT,0,False,[],IMG119,test
+IMG120,normal,CCRT,0,False,[],IMG120,calibration
+IMG121,normal,MLOLT,0,False,[],IMG121,test
+IMG122,normal,MLORT,0,False,[],IMG122,test
+IMG123,normal,CCLT,0,False,[],IMG123,test
+IMG124,normal,MLOLT,0,False,[],IMG124,test
+IMG128,normal,CCRT,0,False,[],IMG128,test
+IMG130,normal,MLORT,0,False,[],IMG130,test
+IMG131,mass,CCLT,1,False,"[(True, 172.0, 3022.0)]",IMG131,test
+IMG132,mass,CCRT,1,False,"[(True, 3477.0, 1665.0)]",IMG132,test
+IMG134,mass,MLORT,1,False,"[(True, 1614.0, 1307.0)]",IMG134,test
+IMG136,mass,CCRT,1,False,"[(True, 1149.0, 1017.0)]",IMG136,calibration
+IMG137,normal,CCLT,0,False,[],IMG137,calibration
+IMG138,mass,MLORT,1,False,"[(True, 2039.0, 2955.0)]",IMG138,test
+IMG140,mass,CCRT,1,True,"[(False, 2058.0, 2601.0), (True, 2858.0, 2769.0)]",IMG140,test
+IMG142,mass,MLORT,1,True,"[(False, 987.0, 1832.0), (True, 1467.0, 1973.0)]",IMG142,test
+IMG143,mass,CCLT,1,True,"[(False, 705.0, 2604.0), (True, 920.0, 2979.0)]",IMG143,test
+IMG144,mass,CCRT,2,False,"[(True, 3060.0, 1537.0), (True, 2964.0, 2576.0)]",IMG144,calibration
+IMG146,mass,MLORT,2,False,"[(True, 1433.0, 1405.0), (True, 1393.0, 1651.0)]",IMG146,test
+IMG148,mass,CCRT,1,False,"[(True, 1662.0, 680.0)]",IMG148,calibration
+IMG150,mass,MLORT,1,False,"[(True, 4411.0, 2710.0)]",IMG150,test
+IMG151,normal,CCLT,0,False,[],IMG151,test
+IMG152,normal,CCRT,0,False,[],IMG152,calibration
+IMG153,normal,MLOLT,0,False,[],IMG153,test
+IMG154,normal,MLORT,0,False,[],IMG154,calibration
+IMG155,normal,CCLT,0,False,[],IMG155,test
+IMG156,mass,CCRT,1,False,"[(True, 2787.0, 2665.0)]",IMG156,test
+IMG157,normal,MLOLT,0,False,[],IMG157,test
+IMG158,mass,MLORT,1,False,"[(True, 3678.0, 2996.0)]",IMG158,calibration
+IMG160,normal,CCLT,0,False,[],IMG160,test
+IMG162,normal,MLOLT,0,False,[],IMG162,test
+IMG163,normal,CCLT,0,False,[],IMG163,test
+IMG164,mass,CCRT,1,False,"[(True, 2949.0, 3054.0)]",IMG164,calibration
+IMG165,normal,MLOLT,0,False,[],IMG165,test
+IMG166,mass,CCRT,1,False,"[(True, 3602.0, 1806.0)]",IMG166,calibration
+IMG167,normal,CCLT,0,False,[],IMG167,test
+IMG168,normal,CCRT,0,False,[],IMG168,calibration
+IMG169,normal,MLOLT,0,False,[],IMG169,test
+IMG170,normal,MLORT,0,False,[],IMG170,calibration
+IMG171,normal,MLOLT,0,False,[],IMG171,test
+IMG172,mass,CCRT,1,False,"[(True, 3841.0, 2815.0)]",IMG172,test
+IMG173,normal,MLORT,0,False,[],IMG173,calibration
+IMG174,normal,MLOLT,0,False,[],IMG174,test
+IMG175,normal,CCRT,0,False,[],IMG175,test
+IMG176,normal,CCLT,0,False,[],IMG176,test
+IMG177,normal,MLORT,0,False,[],IMG177,calibration
+IMG178,normal,CCRT,0,False,[],IMG178,test
+IMG179,normal,CCLT,0,False,[],IMG179,test
+IMG180,normal,CCRT,0,False,[],IMG180,calibration
+IMG181,normal,MLORT,0,False,[],IMG181,test
+IMG182,normal,CCRT,0,False,[],IMG182,calibration
+IMG183,normal,CCLT,0,False,[],IMG183,test
+IMG184,mass,CCRT,5,False,"[(True, 2582.0, 3520.0), (True, 3158.0, 3851.0), (True, 3818.0, 3354.0), (True, 3501.0, 1996.0), (True, 3497.0, 1468.0)]",IMG184,test
+IMG185,normal,MLOLT,0,False,[],IMG185,calibration
+IMG186,mass,MLORT,4,False,"[(True, 2650.0, 2589.0), (True, 2573.0, 4093.0), (True, 3260.0, 3931.0), (True, 3519.0, 3356.0)]",IMG186,calibration
+IMG187,normal,MLOLT,0,False,[],IMG187,test
+IMG188,normal,MLORT,0,False,[],IMG188,test
+IMG189,normal,MLORT,0,False,[],IMG189,test
+IMG190,normal,CCLT,0,False,[],IMG190,test
+IMG191,mass,CCRT,1,False,"[(True, 2744.0, 1065.0)]",IMG191,test
+IMG192,normal,CCLT,0,False,[],IMG192,test
+IMG193,normal,CCRT,0,False,[],IMG193,test
+IMG194,normal,MLOLT,0,False,[],IMG194,calibration
+IMG196,normal,CCRT,0,False,[],IMG196,test
+IMG197,normal,MLOLT,0,False,[],IMG197,test
+IMG198,normal,MLORT,0,False,[],IMG198,test
+IMG199,mass,CCLT,2,False,"[(True, 572.0, 2661.0), (True, 1036.0, 3709.0)]",IMG199,test
+IMG200,mass,CCRT,1,False,"[(True, 4321.0, 1887.0)]",IMG200,calibration
+IMG201,mass,MLOLT,2,False,"[(True, 747.0, 3033.0), (True, 814.0, 3921.0)]",IMG201,test
+IMG202,mass,MLORT,1,False,"[(True, 3700.0, 2543.0)]",IMG202,test
+IMG207,normal,MLORT,0,False,[],IMG207,test
+IMG208,normal,MLOLT,0,False,[],IMG208,test
+IMG209,normal,CCRT,0,False,[],IMG209,test
+IMG210,normal,CCLT,0,False,[],IMG210,test
+IMG211,normal,CCLT,0,False,[],IMG211,calibration
+IMG212,normal,CCRT,0,False,[],IMG212,test
+IMG213,normal,MLOLT,0,False,[],IMG213,calibration
+IMG214,normal,MLORT,0,False,[],IMG214,test
+IMG215,normal,CCLT,0,False,[],IMG215,test
+IMG216,normal,CCRT,0,False,[],IMG216,test
+IMG217,normal,MLOLT,0,False,[],IMG217,calibration
+IMG218,normal,MLORT,0,False,[],IMG218,test
+IMG219,mass,CCLT,1,False,"[(True, 337.0, 3144.0)]",IMG219,test
+IMG220,mass,CCRT,1,False,"[(True, 3813.0, 1671.0)]",IMG220,test
+IMG221,normal,MLOLT,0,False,[],IMG221,calibration
+IMG222,mass,MLORT,1,False,"[(True, 2989.0, 2406.0)]",IMG222,test
+IMG223,normal,CCLT,0,False,[],IMG223,test
+IMG224,normal,CCRT,0,False,[],IMG224,test
+IMG225,normal,MLOLT,0,False,[],IMG225,test
+IMG226,normal,MLORT,0,False,[],IMG226,test
+IMG227,normal,CCLT,0,False,[],IMG227,test
+IMG228,normal,CCRT,0,False,[],IMG228,calibration
+IMG229,normal,MLOLT,0,False,[],IMG229,test
+IMG230,normal,MLORT,0,False,[],IMG230,test
+IMG231,normal,CCLT,0,False,[],IMG231,test
+IMG232,mass,CCRT,1,False,"[(True, 4428.0, 1151.0)]",IMG232,calibration
+IMG233,mass,MLOLT,2,False,"[(True, 1223.0, 2914.0), (True, 1363.0, 3028.0)]",IMG233,test
+IMG234,mass,MLORT,1,False,"[(True, 3774.0, 2557.0)]",IMG234,test
+IMG235,normal,CCLT,0,False,[],IMG235,test
+IMG236,normal,CCRT,0,False,[],IMG236,test
+IMG237,mass,MLOLT,1,False,"[(True, 495.0, 2194.0)]",IMG237,calibration
+IMG238,normal,MLORT,0,False,[],IMG238,calibration
+IMG239,normal,CCLT,0,False,[],IMG239,test
+IMG240,normal,CCRT,0,False,[],IMG240,test
+IMG241,normal,MLOLT,0,False,[],IMG241,test
+IMG242,normal,MLORT,0,False,[],IMG242,test
+IMG243,normal,CCLT,0,False,[],IMG243,test
+IMG244,normal,CCRT,0,False,[],IMG244,test
+IMG245,normal,MLOLT,0,False,[],IMG245,test
+IMG246,normal,MLORT,0,False,[],IMG246,test
+IMG247,normal,CCLT,0,False,[],IMG247,test
+IMG248,normal,CCRT,0,False,[],IMG248,test
+IMG249,normal,MLOLT,0,False,[],IMG249,test
+IMG250,normal,MLORT,0,False,[],IMG250,test
+IMG251,mass,CCLT,1,False,"[(True, 579.0, 1804.0)]",IMG251,test
+IMG252,mass,CCRT,2,False,"[(True, 4323.0, 3054.0), (True, 2961.0, 3432.0)]",IMG252,calibration
+IMG253,mass,MLOLT,1,False,"[(True, 1196.0, 2423.0)]",IMG253,test
+IMG254,mass,MLORT,2,False,"[(True, 3227.0, 4423.0), (True, 4605.0, 3997.0)]",IMG254,calibration
+IMG255,mass,CCLT,1,False,"[(True, 476.0, 3718.0)]",IMG255,calibration
+IMG256,normal,CCRT,0,False,[],IMG256,test
+IMG258,normal,MLORT,0,False,[],IMG258,calibration
+IMG259,normal,CCLT,0,False,[],IMG259,test
+IMG260,normal,CCRT,0,False,[],IMG260,test
+IMG261,normal,MLOLT,0,False,[],IMG261,test
+IMG263,normal,CCLT,0,False,[],IMG263,test
+IMG264,normal,CCRT,0,False,[],IMG264,test
+IMG265,normal,MLOLT,0,False,[],IMG265,test
+IMG266,normal,MLORT,0,False,[],IMG266,calibration
+IMG267,normal,MLORT,0,False,[],IMG267,test
+IMG268,normal,CCRT,0,False,[],IMG268,test
+IMG269,normal,CCLT,0,False,[],IMG269,test
+IMG270,normal,MLOLT,0,False,[],IMG270,test
+IMG271,normal,MLOLT,0,False,[],IMG271,test
+IMG272,mass,CCRT,1,False,"[(True, 3621.0, 1298.0)]",IMG272,test
+IMG274,mass,CCLT,2,False,"[(True, 1377.0, 3630.0), (True, 885.0, 2580.0)]",IMG274,test
+IMG275,mass,CCLT,1,False,"[(True, 68.0, 2174.0)]",IMG275,calibration
+IMG276,mass,MLOLT,1,False,"[(True, 165.0, 3115.0)]",IMG276,test
+IMG277,mass,MLOLT,2,False,"[(True, 1281.0, 3943.0), (True, 784.0, 3207.0)]",IMG277,test
+IMG278,mass,MLORT,3,True,"[(False, 3411.0, 3058.0), (True, 3240.0, 2455.0), (True, 3922.0, 2264.0), (True, 4277.0, 2342.0)]",IMG278,test
+IMG279,mass,CCRT,2,True,"[(False, 3550.0, 2786.0), (True, 3982.0, 2396.0), (True, 4268.0, 1887.0)]",IMG279,test
+IMG280,mass,MLORT,1,False,"[(True, 3763.0, 3676.0)]",IMG280,test
+IMG283,mass,MLOLT,2,False,"[(True, 613.0, 3684.0), (True, 985.0, 3309.0)]",IMG283,test
+IMG284,mass,CCLT,2,False,"[(True, 693.0, 3490.0), (True, 941.0, 3145.0)]",IMG284,test
+IMG285,mass,CCLT,1,False,"[(True, 1313.0, 3182.0)]",IMG285,test
+IMG287,mass,MLOLT,1,False,"[(True, 1270.0, 3840.0)]",IMG287,calibration
+IMG289,normal,CCLT,0,False,[],IMG289,test
+IMG290,mass,CCLT,1,False,"[(True, 905.0, 3967.0)]",IMG290,test
+IMG291,mass,CCRT,1,False,"[(True, 3742.0, 2308.0)]",IMG291,test
+IMG292,mass,MLOLT,1,False,"[(True, 764.0, 3561.0)]",IMG292,calibration
+IMG293,normal,MLORT,0,False,[],IMG293,test
+IMG294,mass,CCRT,1,False,"[(True, 3570.0, 2011.0)]",IMG294,test
+IMG295,mass,MLORT,1,False,"[(True, 3123.0, 3122.0)]",IMG295,test
+IMG296,mass,MLOLT,3,False,"[(True, 850.0, 2266.0), (True, 336.0, 1868.0), (True, 324.0, 1405.0)]",IMG296,test
+IMG297,mass,CCLT,2,False,"[(True, 662.0, 2557.0), (True, 100.0, 3167.0)]",IMG297,test
+IMG298,mass,CCLT,1,False,"[(True, 934.0, 2972.0)]",IMG298,test
+IMG299,mass,MLOLT,1,False,"[(True, 1199.0, 2982.0)]",IMG299,test
+IMG302,normal,MLOLT,0,False,[],IMG302,test
+IMG304,mass,CCLT,1,False,"[(True, 1096.0, 2385.0)]",IMG304,test
+IMG305,mass,MLOLT,1,False,"[(True, 1110.0, 2993.0)]",IMG305,test
+IMG306,mass,CCRT,1,False,"[(True, 2982.0, 2874.0)]",IMG306,test
+IMG307,mass,MLORT,1,False,"[(True, 2940.0, 4137.0)]",IMG307,test
+IMG308,mass,MLOLT,1,False,"[(True, 1345.0, 2540.0)]",IMG308,calibration
+IMG309,mass,CCLT,1,False,"[(True, 330.0, 2933.0)]",IMG309,calibration
+IMG310,mass,CCRT,1,False,"[(True, 3146.0, 843.0)]",IMG310,test
+IMG311,mass,MLOLT,2,False,"[(True, 826.0, 2635.0), (True, 325.0, 4541.0)]",IMG311,test
+IMG312,mass,MLORT,1,False,"[(True, 3383.0, 2603.0)]",IMG312,calibration
+IMG313,normal,CCLT,0,False,[],IMG313,test
+IMG314,normal,MLOLT,0,False,[],IMG314,calibration
+IMG315,mass,MLORT,1,False,"[(True, 4056.0, 1587.0)]",IMG315,test
+IMG316,mass,CCRT,1,False,"[(True, 4654.0, 2047.0)]",IMG316,test
+IMG317,mass,MLORT,1,False,"[(True, 4342.0, 2224.0)]",IMG317,calibration
+IMG318,mass,CCLT,1,False,"[(True, 1758.0, 2978.0)]",IMG318,test
+IMG319,mass,MLOLT,1,False,"[(True, 1797.0, 3342.0)]",IMG319,calibration
+IMG320,mass,MLORT,1,False,"[(True, 3512.0, 2879.0)]",IMG320,test
+IMG321,normal,CCLT,0,False,[],IMG321,test
+IMG322,mass,CCRT,3,False,"[(True, 2400.0, 2775.0), (True, 3764.0, 1429.0), (True, 4158.0, 1670.0)]",IMG322,calibration
+IMG323,mass,MLOLT,1,False,"[(True, 167.0, 3196.0)]",IMG323,test
+IMG324,mass,MLORT,3,False,"[(True, 1861.0, 3267.0), (True, 3489.0, 2855.0), (True, 3020.0, 1747.0)]",IMG324,test
+IMG325,mass,MLORT,1,False,"[(True, 4520.0, 1869.0)]",IMG325,calibration
+IMG326,mass,CCLT,2,False,"[(True, 807.0, 3290.0), (True, 670.0, 2557.0)]",IMG326,calibration
+IMG327,mass,MLOLT,1,False,"[(True, 716.0, 3726.0)]",IMG327,calibration
+IMG328,mass,CCRT,1,False,"[(True, 3455.0, 4051.0)]",IMG328,test
+IMG329,mass,MLORT,1,False,"[(True, 3411.0, 4065.0)]",IMG329,calibration
+IMG330,normal,CCLT,0,False,[],IMG330,test
+IMG331,mass,CCLT,2,False,"[(True, 1215.0, 2385.0), (True, 131.0, 2049.0)]",IMG331,test
+IMG332,normal,CCRT,0,False,[],IMG332,calibration
+IMG333,mass,MLOLT,2,False,"[(True, 1151.0, 3309.0), (True, 643.0, 2364.0)]",IMG333,test
+IMG334,normal,MLORT,0,False,[],IMG334,calibration
+IMG335,normal,CCLT,0,False,[],IMG335,calibration
+IMG336,normal,CCRT,0,False,[],IMG336,test
+IMG337,normal,MLOLT,0,False,[],IMG337,calibration
+IMG338,normal,MLORT,0,False,[],IMG338,calibration
+IMG339,mass,CCRT,1,False,"[(True, 4100.0, 1275.0)]",IMG339,calibration
+IMG340,normal,CCLT,0,False,[],IMG340,calibration
+IMG341,normal,MLOLT,0,False,[],IMG341,calibration
+IMG342,mass,MLORT,1,False,"[(True, 3791.0, 2393.0)]",IMG342,test
+IMG343,normal,CCLT,0,False,[],IMG343,test
+IMG344,normal,CCRT,0,False,[],IMG344,calibration
+IMG345,normal,MLOLT,0,False,[],IMG345,test
+IMG346,normal,MLORT,0,False,[],IMG346,calibration
+IMG347,normal,CCLT,0,False,[],IMG347,calibration
+IMG348,normal,CCRT,0,False,[],IMG348,test
+IMG349,normal,MLOLT,0,False,[],IMG349,calibration
+IMG350,normal,MLORT,0,False,[],IMG350,test
+IMG351,normal,CCRT,0,False,[],IMG351,calibration
+IMG352,normal,CCLT,0,False,[],IMG352,calibration
+IMG353,normal,MLOLT,0,False,[],IMG353,test
+IMG354,normal,MLORT,0,False,[],IMG354,test
+IMG356,mass,CCRT,1,True,"[(True, 3772.0, 3083.0), (False, 4422.0, 3905.0), (False, 4305.0, 2739.0)]",IMG356,test
+IMG359,normal,CCLT,0,False,[],IMG359,test
+IMG361,normal,MLOLT,0,False,[],IMG361,calibration
+IMG363,normal,CCLT,0,False,[],IMG363,test
+IMG364,normal,CCRT,0,False,[],IMG364,calibration
+IMG365,normal,MLOLT,0,False,[],IMG365,test
+IMG366,normal,MLORT,0,False,[],IMG366,test
+IMG367,mass,CCLT,4,False,"[(True, 1121.0, 2331.0), (True, 1671.0, 3422.0), (True, 1051.0, 3942.0), (True, 1356.0, 4139.0)]",IMG367,calibration
+IMG368,normal,CCRT,0,False,[],IMG368,test
+IMG369,mass,MLOLT,3,False,"[(True, 1753.0, 2931.0), (True, 810.0, 3688.0), (True, 2216.0, 3687.0)]",IMG369,test
+IMG370,mass,MLORT,1,False,"[(True, 4370.0, 698.0)]",IMG370,test
+IMG371,normal,CCLT,0,False,[],IMG371,test
+IMG372,normal,CCRT,0,False,[],IMG372,calibration
+IMG373,normal,MLOLT,0,False,[],IMG373,calibration
+IMG374,normal,MLORT,0,False,[],IMG374,test
+IMG375,normal,CCLT,0,False,[],IMG375,test
+IMG376,normal,CCRT,0,False,[],IMG376,calibration
+IMG377,normal,MLOLT,0,False,[],IMG377,test
+IMG378,normal,MLORT,0,False,[],IMG378,calibration
+IMG379,normal,CCLT,0,False,[],IMG379,test
+IMG380,normal,CCRT,0,False,[],IMG380,calibration
+IMG381,normal,MLORT,0,False,[],IMG381,calibration
+IMG382,normal,MLOLT,0,False,[],IMG382,test
+IMG383,mass,CCLT,2,False,"[(True, 1217.0, 3484.0), (True, 971.0, 2454.0)]",IMG383,calibration
+IMG384,normal,CCRT,0,False,[],IMG384,calibration
+IMG385,mass,MLOLT,1,False,"[(True, 1364.0, 3674.0)]",IMG385,test
+IMG386,normal,MLORT,0,False,[],IMG386,test
+IMG387,normal,CCRT,0,False,[],IMG387,test
+IMG388,normal,CCLT,0,False,[],IMG388,test
+IMG389,normal,MLORT,0,False,[],IMG389,test
+IMG390,normal,MLOLT,0,False,[],IMG390,calibration
+IMG391,normal,CCLT,0,False,[],IMG391,test
+IMG392,normal,CCRT,0,False,[],IMG392,test
+IMG393,normal,MLOLT,0,False,[],IMG393,test
+IMG394,mass,MLORT,1,False,"[(True, 4243.0, 1757.0)]",IMG394,test
+IMG395,normal,CCLT,0,False,[],IMG395,test
+IMG396,normal,CCRT,0,False,[],IMG396,calibration
+IMG397,normal,MLOLT,0,False,[],IMG397,test
+IMG398,normal,MLORT,0,False,[],IMG398,calibration
+IMG399,normal,CCLT,0,False,[],IMG399,calibration
+IMG400,normal,CCRT,0,False,[],IMG400,test
+IMG401,mass,CCLT,1,False,"[(True, 392.0, 3491.0)]",IMG401,test
+IMG402,mass,CCRT,1,False,"[(True, 3482.0, 3481.0)]",IMG402,test
+IMG403,mass,MLORT,1,False,"[(True, 2930.0, 3299.0)]",IMG403,test
+IMG404,mass,MLOLT,1,False,"[(True, 794.0, 2281.0)]",IMG404,calibration
+IMG407,mass,CCRT,3,False,"[(True, 3474.0, 1743.0), (True, 4313.0, 1747.0), (True, 4697.0, 3826.0)]",IMG407,calibration
+IMG408,mass,CCLT,3,False,"[(True, 1581.0, 3123.0), (True, 350.0, 3144.0), (True, 523.0, 2873.0)]",IMG408,calibration
+IMG409,mass,MLOLT,4,False,"[(True, 1795.0, 3781.0), (True, 365.0, 4315.0), (True, 527.0, 4152.0), (True, 773.0, 4194.0)]",IMG409,test
+IMG410,mass,MLORT,4,False,"[(True, 2687.0, 2994.0), (True, 3200.0, 2413.0), (True, 4409.0, 2445.0), (True, 4655.0, 2858.0)]",IMG410,test
+IMG411,mass,CCLT,2,False,"[(True, 801.0, 3374.0), (True, 1465.0, 3170.0)]",IMG411,calibration
+IMG412,mass,MLOLT,3,False,"[(True, 488.0, 4089.0), (True, 1260.0, 3648.0), (True, 1197.0, 4082.0)]",IMG412,test
+IMG413,mass,CCRT,2,False,"[(True, 4269.0, 3557.0), (True, 3857.0, 3184.0)]",IMG413,test
+IMG414,mass,MLORT,2,False,"[(True, 4414.0, 3117.0), (True, 3801.0, 3033.0)]",IMG414,test
+IMG415,mass,CCRT,2,False,"[(True, 3584.0, 2763.0), (True, 3849.0, 4356.0)]",IMG415,test
+IMG416,mass,MLORT,2,False,"[(True, 3205.0, 3273.0), (True, 4324.0, 4440.0)]",IMG416,calibration
+IMG417,mass,CCLT,2,False,"[(True, 806.0, 3256.0), (True, 988.0, 2855.0)]",IMG417,test
+IMG418,mass,MLOLT,1,False,"[(True, 342.0, 3620.0)]",IMG418,test
+IMG419,mass,CCLT,2,True,"[(True, 792.0, 4453.0), (True, 1177.0, 3286.0), (False, 816.0, 3857.0)]",IMG419,test
+IMG420,mass,CCRT,1,False,"[(True, 3661.0, 3877.0)]",IMG420,test
+IMG421,mass,MLOLT,1,True,"[(True, 497.0, 3854.0), (False, 960.0, 3548.0)]",IMG421,test
+IMG422,mass,MLORT,1,False,"[(True, 3246.0, 3504.0)]",IMG422,test
+IMG423,mass,CCRT,1,False,"[(True, 3845.0, 4409.0)]",IMG423,calibration
+IMG424,mass,MLORT,1,False,"[(True, 4281.0, 4072.0)]",IMG424,test
+IMG425,mass,CCLT,1,False,"[(True, 596.0, 1944.0)]",IMG425,test
+IMG426,mass,MLOLT,1,False,"[(True, 1577.0, 2362.0)]",IMG426,test
+IMG427,mass,CCLT,1,False,"[(True, 322.0, 4285.0)]",IMG427,test
+IMG428,mass,MLOLT,1,False,"[(True, 477.0, 3501.0)]",IMG428,test
+IMG431,mass,CCLT,1,False,"[(True, 398.0, 3658.0)]",IMG431,test
+IMG432,mass,CCRT,1,False,"[(True, 4320.0, 3282.0)]",IMG432,calibration
+IMG433,mass,MLOLT,2,False,"[(True, 311.0, 3334.0), (True, 604.0, 2831.0)]",IMG433,test
+IMG434,mass,MLORT,1,False,"[(True, 3981.0, 3358.0)]",IMG434,calibration
+IMG436,mass,MLOLT,1,True,"[(True, 84.0, 872.0)]",IMG436,calibration
+IMG437,mass,CCLT,1,False,"[(True, 242.0, 1885.0)]",IMG437,test
+IMG438,mass,CCRT,1,False,"[(True, 2873.0, 2410.0)]",IMG438,calibration
+IMG439,mass,MLOLT,1,False,"[(True, 1322.0, 1837.0)]",IMG439,calibration
+IMG440,mass,MLORT,1,False,"[(True, 3563.0, 3390.0)]",IMG440,test
+IMG441,mass,CCLT,2,False,"[(True, 604.0, 3032.0), (True, 646.0, 2551.0)]",IMG441,calibration
+IMG442,mass,MLOLT,2,False,"[(True, 295.0, 3934.0), (True, 448.0, 3534.0)]",IMG442,test
+IMG443,mass,CCLT,1,False,"[(True, 479.0, 2724.0)]",IMG443,calibration
+IMG444,mass,MLOLT,1,False,"[(True, 1109.0, 3226.0)]",IMG444,test
+IMG445,mass,CCRT,2,False,"[(True, 4547.0, 1082.0), (True, 3395.0, 3413.0)]",IMG445,test
+IMG446,mass,MLORT,3,False,"[(True, 4282.0, 2909.0), (True, 3695.0, 4292.0), (True, 3766.0, 2198.0)]",IMG446,calibration
+IMG448,mass,MLORT,1,False,"[(True, 3547.0, 3202.0)]",IMG448,test
+IMG449,mass,CCRT,1,False,"[(True, 3624.0, 2396.0)]",IMG449,test
+IMG450,mass,MLOLT,1,False,"[(True, 1324.0, 2604.0)]",IMG450,calibration
+IMG451,mass,CCLT,1,False,"[(True, 943.0, 2168.0)]",IMG451,test
+IMG452,mass,MLOLT,1,False,"[(True, 28.0, 3503.0)]",IMG452,test
+IMG453,mass,CCLT,1,False,"[(True, 108.0, 3409.0)]",IMG453,test
+IMG454,mass,MLOLT,1,False,"[(True, 1251.0, 2618.0)]",IMG454,calibration
+IMG455,mass,CCLT,1,False,"[(True, 140.0, 2364.0)]",IMG455,test
+IMG456,mass,CCLT,1,False,"[(True, 424.0, 2602.0)]",IMG456,test
+IMG457,mass,MLOLT,1,False,"[(True, 688.0, 2662.0)]",IMG457,calibration
+IMG458,mass,CCLT,1,False,"[(True, 608.0, 2958.0)]",IMG458,test
+IMG459,mass,MLOLT,1,False,"[(True, 888.0, 3282.0)]",IMG459,test
+IMG460,mass,CCLT,1,False,"[(True, 372.0, 3114.0)]",IMG460,test
+IMG461,normal,MLOLT,0,False,[],IMG461,test
+IMG462,normal,CCLT,0,False,[],IMG462,test
+IMG463,normal,MLOLT,0,False,[],IMG463,test
+IMG464,normal,CCLT,0,False,[],IMG464,test
+IMG465,mass,MLOLT,1,False,"[(True, 714.0, 3420.0)]",IMG465,test
+IMG466,mass,MLOLT,1,False,"[(True, 736.0, 2454.0)]",IMG466,test
+IMG467,mass,MLOLT,1,False,"[(True, 1523.0, 3270.0)]",IMG467,calibration
+IMG468,mass,CCLT,1,False,"[(True, 620.0, 2060.0)]",IMG468,calibration
+IMG469,mass,MLOLT,2,True,"[(True, 873.0, 3796.0), (True, 933.0, 2976.0), (False, 441.0, 3332.0)]",IMG469,test
+IMG470,mass,MLOLT,3,True,"[(True, 966.0, 3472.0), (True, 462.0, 3259.0), (True, 771.0, 3898.0), (False, 282.0, 2704.0)]",IMG470,test
+IMG471,mass,MLOLT,1,False,"[(True, 516.0, 3416.0)]",IMG471,test
+IMG472,mass,CCLT,1,False,"[(True, 520.0, 4156.0)]",IMG472,test
+IMG473,mass,MLOLT,1,False,"[(True, 2843.0, 3186.0)]",IMG473,test
+IMG474,mass,CCLT,1,False,"[(True, 2265.0, 2442.0)]",IMG474,test
+IMG475,mass,MLOLT,2,False,"[(True, 2003.0, 3744.0), (True, 831.0, 2716.0)]",IMG475,test
+IMG476,mass,CCLT,1,False,"[(True, 1802.0, 3052.0)]",IMG476,test
+IMG477,mass,MLOLT,1,False,"[(True, 732.0, 2616.0)]",IMG477,test
+IMG478,mass,CCLT,2,False,"[(True, 714.0, 1542.0), (True, 348.0, 2886.0)]",IMG478,test
+IMG479,mass,MLORT,1,False,"[(True, 3956.0, 2098.0)]",IMG479,test
+IMG480,mass,CCRT,1,False,"[(True, 4334.0, 2408.0)]",IMG480,calibration
+IMG481,mass,MLORT,1,False,"[(True, 4120.0, 3744.0)]",IMG481,test
+IMG482,mass,CCRT,1,False,"[(True, 4061.0, 2514.0)]",IMG482,calibration
+IMG483,mass,CCLT,1,False,"[(True, 1182.0, 2889.0)]",IMG483,test
+IMG484,mass,MLOLT,1,False,"[(True, 1070.0, 3540.0)]",IMG484,test
+IMG485,mass,MLORT,1,False,"[(True, 3511.0, 3212.0)]",IMG485,calibration
+IMG486,mass,CCLT,1,False,"[(True, 748.0, 3616.0)]",IMG486,calibration
+IMG487,mass,MLOLT,1,False,"[(True, 913.0, 3318.0)]",IMG487,test
+IMG488,mass,CCLT,1,False,"[(True, 910.0, 2760.0)]",IMG488,test
+IMG489,mass,MLOLT,1,False,"[(True, 1277.0, 2603.0)]",IMG489,calibration
+IMG490,mass,CCLT,1,False,"[(True, 121.0, 2170.0)]",IMG490,test
+IMG491,mass,MLOLT,1,False,"[(True, 907.0, 2346.0)]",IMG491,test
+IMG492,mass,CCLT,1,False,"[(True, 1141.0, 2929.0)]",IMG492,calibration
+IMG493,mass,MLOLT,1,False,"[(True, 1292.0, 3093.0)]",IMG493,test
+IMG494,mass,CCRT,1,False,"[(True, 3691.0, 3185.0)]",IMG494,calibration
+IMG495,mass,MLORT,1,False,"[(True, 3409.0, 4268.0)]",IMG495,calibration
+IMG496,mass,MLORT,1,False,"[(True, 4232.0, 2028.0)]",IMG496,test
+IMG497,mass,CCRT,1,True,"[(False, 3411.0, 3283.0), (True, 3744.0, 2321.0)]",IMG497,test
+IMG498,mass,MLORT,1,True,"[(False, 3211.0, 3613.0), (True, 3548.0, 2932.0)]",IMG498,test
+IMG499,mass,CCRT,1,False,"[(True, 3333.0, 2874.0)]",IMG499,test
+IMG500,mass,MLORT,1,False,"[(True, 3279.0, 3913.0)]",IMG500,test
+IMG501,mass,CCRT,1,False,"[(True, 4495.0, 2323.0)]",IMG501,calibration
+IMG502,mass,MLORT,1,False,"[(True, 4153.0, 3265.0)]",IMG502,calibration
+IMG503,normal,MLOLT,0,False,[],IMG503,test
+IMG504,normal,MLORT,0,False,[],IMG504,test
+IMG505,normal,MLORT,0,False,[],IMG505,test
+IMG506,normal,CCRT,0,False,[],IMG506,calibration
+IMG507,normal,MLORT,0,False,[],IMG507,test
+IMG508,normal,MLOLT,0,False,[],IMG508,calibration
+IMG509,normal,CCLT,0,False,[],IMG509,test
+IMG510,normal,MLOLT,0,False,[],IMG510,calibration
