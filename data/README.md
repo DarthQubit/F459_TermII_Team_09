@@ -12,7 +12,7 @@ list the images used and their calibration or test part.
 - **CMMD**: 1 013 images have at least one outline labelled "mass". Patients are
   shuffled with seed 459 and drawn until exactly 300 images are reached. Only the
   oblique view of the selected breast is downloaded. Each polygon is filled; an
-  image with two masses gets the union.
+  image with several masses gets the union.
 - **DMID**: an image is a *mass* image if `Metadata.xlsx` lists a CIRC, SPIC or
   MISC finding and a mask file exists (241). It is *normal* if its only row is
   NORM (200). The other 69 images are left out. 19 mass images also have a
@@ -20,7 +20,8 @@ list the images used and their calibration or test part.
   centres in the metadata (`prompt_transfer.datasets.mass_only`, 13 images change). Stray dots
   below 1 % of the mask are dropped (3 images).
 - **SPECT**: each study is a 50×70×70 volume. Five slices that contain
-  myocardium are taken per study. One study with a cropped mask is left out.
+  myocardium are taken per study. Two studies without a mask
+  file and one with a cropped mask are left out, which leaves 100 studies.
 
 ## Calibration / test split
 
