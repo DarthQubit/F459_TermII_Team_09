@@ -1,0 +1,17 @@
+[project]
+name = "prompt_transfer"
+version = "0.1.0"
+description = "Medical SAM3 cross-modality prompt transfer evaluation (F459 Team 09)"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "nibabel", "pydicom", "scikit-image", "pandas", "pillow", "tifffile", "imagecodecs", "openpyxl", "certifi"]
+
+[project.optional-dependencies]
+# needed only to run the models (not to rebuild the tables from results/)
+model = ["torch", "torchvision", "timm>=1.0.17", "ftfy==6.1.1", "regex", "iopath", "einops", "pycocotools", "psutil", "tqdm", "huggingface_hub", "opencv-python"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
