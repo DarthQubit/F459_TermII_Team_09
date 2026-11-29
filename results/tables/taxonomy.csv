@@ -1,0 +1,76 @@
+model,rules,data,prompt,predictions,failures,failure_share,False alarm,Miss,Wrong target,Hollow filled,Leakage,Under-segmentation,Fragmentation,Boundary error,Unclassified
+medsam3,authors,cmmd,text,633,582,0.919431279620853,0,6,357,0,95,11,31,34,48
+medsam3,authors,cmmd,point ideal,211,150,0.7109004739336493,0,2,1,0,62,29,6,44,6
+medsam3,authors,cmmd,box ideal,211,42,0.1990521327014218,0,0,0,0,8,0,1,32,1
+medsam3,authors,cmmd,point perturbed,211,149,0.7061611374407583,0,0,1,0,71,29,2,32,14
+medsam3,authors,cmmd,box perturbed,211,73,0.3459715639810427,0,0,1,0,12,0,0,59,1
+medsam3,authors,dmid,text,927,849,0.9158576051779935,391,24,247,0,58,36,24,37,32
+medsam3,authors,dmid,point ideal,169,124,0.7337278106508875,0,0,3,0,44,41,0,36,0
+medsam3,authors,dmid,box ideal,169,19,0.11242603550295859,0,0,0,0,0,2,0,15,2
+medsam3,authors,dmid,point perturbed,169,121,0.7159763313609467,0,4,0,0,41,34,1,41,0
+medsam3,authors,dmid,box perturbed,169,52,0.3076923076923077,0,0,5,0,0,7,0,39,1
+medsam3,authors,spect,text,1095,1021,0.9324200913242009,0,224,400,164,3,108,1,109,12
+medsam3,authors,spect,point ideal,365,222,0.6082191780821918,0,0,1,114,8,31,0,68,0
+medsam3,authors,spect,box ideal,365,25,0.0684931506849315,0,0,0,16,0,0,0,9,0
+medsam3,authors,spect,point perturbed,365,217,0.5945205479452055,0,0,1,120,8,35,0,53,0
+medsam3,authors,spect,box perturbed,365,108,0.2958904109589041,0,0,0,59,0,4,0,42,3
+medsam3,authors,ph2,text,200,11,0.055,0,0,1,0,3,4,0,3,0
+medsam3,authors,ph2,point ideal,200,20,0.1,0,3,1,0,10,5,0,1,0
+medsam3,authors,ph2,box ideal,200,6,0.03,0,1,0,0,0,1,0,4,0
+medsam3,authors,ph2,point perturbed,200,21,0.105,0,1,1,0,9,8,0,2,0
+medsam3,authors,ph2,box perturbed,200,81,0.405,0,11,11,0,0,31,3,21,4
+medsam3,authors,hc18,text,200,1,0.005,0,0,0,0,0,0,0,1,0
+medsam3,authors,hc18,point ideal,200,2,0.01,0,2,0,0,0,0,0,0,0
+medsam3,authors,hc18,box ideal,200,114,0.57,0,0,12,0,0,92,0,10,0
+medsam3,authors,hc18,point perturbed,200,1,0.005,0,1,0,0,0,0,0,0,0
+medsam3,authors,hc18,box perturbed,200,176,0.88,0,30,95,0,0,29,0,10,12
+sam3,authors,cmmd,text,633,632,0.9984202211690363,0,569,7,0,55,0,1,0,0
+sam3,authors,cmmd,point ideal,211,154,0.7298578199052133,0,0,0,0,127,8,1,17,1
+sam3,authors,cmmd,box ideal,211,34,0.16113744075829384,0,0,0,0,18,0,0,16,0
+sam3,authors,cmmd,point perturbed,211,153,0.7251184834123223,0,0,0,0,129,10,1,12,1
+sam3,authors,cmmd,box perturbed,211,49,0.23222748815165878,0,0,0,0,24,0,0,25,0
+sam3,authors,dmid,text,927,596,0.6429341963322546,92,394,0,0,108,1,0,0,1
+sam3,authors,dmid,point ideal,169,127,0.7514792899408284,0,0,1,0,76,20,0,29,1
+sam3,authors,dmid,box ideal,169,6,0.03550295857988166,0,0,0,0,0,0,0,5,1
+sam3,authors,dmid,point perturbed,169,129,0.7633136094674556,0,0,0,0,81,24,0,24,0
+sam3,authors,dmid,box perturbed,169,17,0.10059171597633136,0,0,0,0,1,1,0,13,2
+sam3,authors,spect,text,1095,1061,0.9689497716894977,0,928,67,35,4,4,0,16,7
+sam3,authors,spect,point ideal,365,101,0.27671232876712326,0,0,1,53,10,20,0,17,0
+sam3,authors,spect,box ideal,365,8,0.021917808219178082,0,0,0,7,0,0,0,1,0
+sam3,authors,spect,point perturbed,365,109,0.29863013698630136,0,0,1,59,10,18,0,21,0
+sam3,authors,spect,box perturbed,365,53,0.14520547945205478,0,0,0,24,0,0,0,29,0
+sam3,authors,ph2,text,200,177,0.885,0,3,123,0,2,6,19,7,17
+sam3,authors,ph2,point ideal,200,34,0.17,0,11,1,0,11,6,0,5,0
+sam3,authors,ph2,box ideal,200,5,0.025,0,2,1,0,0,0,0,2,0
+sam3,authors,ph2,point perturbed,200,25,0.125,0,6,1,0,6,7,0,5,0
+sam3,authors,ph2,box perturbed,200,32,0.16,0,5,3,0,0,10,1,9,4
+sam3,authors,hc18,text,200,180,0.9,0,100,28,0,0,37,0,15,0
+sam3,authors,hc18,point ideal,200,70,0.35,0,9,0,0,15,10,0,36,0
+sam3,authors,hc18,box ideal,200,38,0.19,0,0,4,0,0,26,1,7,0
+sam3,authors,hc18,point perturbed,200,59,0.295,0,4,0,0,15,13,0,27,0
+sam3,authors,hc18,box perturbed,200,63,0.315,0,2,8,0,0,29,1,23,0
+medsam3,padded,cmmd,text,633,585,0.9241706161137441,0,2,345,0,112,12,29,31,54
+medsam3,padded,cmmd,point ideal,211,147,0.6966824644549763,0,1,0,0,76,25,2,40,3
+medsam3,padded,cmmd,box ideal,211,51,0.24170616113744076,0,0,0,0,7,0,3,40,1
+medsam3,padded,cmmd,point perturbed,211,151,0.7156398104265402,0,1,1,0,80,26,2,35,6
+medsam3,padded,cmmd,box perturbed,211,74,0.35071090047393366,0,0,1,0,12,1,2,58,0
+medsam3,padded,dmid,text,927,854,0.9212513484358145,396,14,230,0,71,27,36,38,42
+medsam3,padded,dmid,point ideal,169,117,0.6923076923076923,0,1,1,0,39,34,0,41,1
+medsam3,padded,dmid,box ideal,169,19,0.11242603550295859,0,0,1,0,0,2,0,15,1
+medsam3,padded,dmid,point perturbed,169,118,0.6982248520710059,0,1,1,0,37,37,1,40,1
+medsam3,padded,dmid,box perturbed,169,44,0.2603550295857988,0,1,4,0,0,4,0,32,3
+medsam3,padded,spect,text,1095,1021,0.9324200913242009,0,224,400,164,3,108,1,109,12
+medsam3,padded,spect,point ideal,365,222,0.6082191780821918,0,0,1,114,8,31,0,68,0
+medsam3,padded,spect,box ideal,365,25,0.0684931506849315,0,0,0,16,0,0,0,9,0
+medsam3,padded,spect,point perturbed,365,217,0.5945205479452055,0,0,1,120,8,35,0,53,0
+medsam3,padded,spect,box perturbed,365,108,0.2958904109589041,0,0,0,59,0,4,0,42,3
+medsam3,padded,ph2,text,200,12,0.06,0,0,0,0,4,5,0,3,0
+medsam3,padded,ph2,point ideal,200,15,0.075,0,2,0,0,8,4,0,1,0
+medsam3,padded,ph2,box ideal,200,5,0.025,0,0,0,0,0,3,1,1,0
+medsam3,padded,ph2,point perturbed,200,18,0.09,0,1,0,0,8,8,0,1,0
+medsam3,padded,ph2,box perturbed,200,78,0.39,0,5,17,0,0,28,2,21,5
+medsam3,padded,hc18,text,200,1,0.005,0,0,0,0,0,0,0,1,0
+medsam3,padded,hc18,point ideal,200,2,0.01,0,2,0,0,0,0,0,0,0
+medsam3,padded,hc18,box ideal,200,120,0.6,0,0,12,0,0,103,0,5,0
+medsam3,padded,hc18,point perturbed,200,0,0.0,0,0,0,0,0,0,0,0,0
+medsam3,padded,hc18,box perturbed,200,171,0.855,0,11,109,0,0,32,0,7,12
