@@ -124,7 +124,7 @@ Mean Dice (overlap with the expert's mask, 0 to 1).
 - **Same protocol for both models:** the inference rules of the Medical SAM3 authors' evaluation code, so each model is tested as released.
 - **Points:** the public Medical SAM3 weights have no click decoder, so its points use SAM 3's click decoder.
 - **Selection protocol:** on unseen images text fails, points are moderate and boxes work, so the protocol recommends the box for mammography and for SPECT.
-- **Failure taxonomy:** text most often marks the wrong place, clicks on mammograms leak or under-fill, clicks on SPECT fill the hollow of the heart wall, and 97 % of Medical SAM3's failures fit one of the eight classes.
+- **Failure taxonomy:** text most often marks the wrong place, clicks on mammograms leak or miss the boundary, clicks on SPECT fill the hollow of the heart wall, and 97 % of Medical SAM3's failures fit one of the eight classes.
 
 ## Method
 
