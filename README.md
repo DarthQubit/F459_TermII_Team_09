@@ -1,8 +1,10 @@
 # Does Promptable Medical Segmentation Transfer Across Modalities?
 
-A frozen **Medical SAM3** is tested on two kinds of images it was not trained on,
-mammograms and heart SPECT scans, with text, point and box prompts. **SAM 3** is the
-reference.
+This repository contains the code and results of a study that asks whether
+**Medical SAM3** transfers to imaging modalities it was not trained on. Medical SAM3 is
+evaluated, without any further training, on mammograms and cardiac SPECT scans with
+text, point and box prompts. It is compared with **SAM 3**, the model it was fine-tuned
+from, which serves as the reference.
 
 The study contributes three things:
 
@@ -39,8 +41,9 @@ used and how they are split is documented in [`data/README.md`](data/README.md).
 
 ## 3. Model weights
 
-No model is trained in this study, so there are no weights of our own. The two
-models are downloaded from Hugging Face (10 GB and 3.4 GB, too large to store here).
+This study does not train any model, so it has no weights of its own. Both models are
+public and are downloaded from Hugging Face (10 GB and 3.4 GB, which is too large to
+store in this repository).
 
 First install the model code and the `hf` download tool:
 
