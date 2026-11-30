@@ -7,7 +7,7 @@ list the images used and their calibration or test part.
 ## From dataset to (image, mask) pairs
 
 - **PH2**: image and mask are read as they are.
-- **HC18**: the annotation is a one-pixel ellipse line. The mask is the convex
+- **HC18**: the annotation is a thin ellipse line. The mask is the convex
   hull of that line (hole filling fails on four ellipses cut by the image border).
 - **CMMD**: 1 013 images have at least one outline labelled "mass". Patients are
   shuffled with seed 459 and drawn until exactly 300 images are reached. Only the
