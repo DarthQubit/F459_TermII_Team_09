@@ -41,9 +41,9 @@ used and how they are split is documented in [`data/README.md`](data/README.md).
 
 ## 3. Model weights
 
-This study does not train any model, so it has no weights of its own. Both models are
-public and are downloaded from Hugging Face (10 GB and 3.4 GB, which is too large to
-store in this repository).
+Both models are used with the pretrained weights released by their authors, and no
+model is trained in this study. The weights are downloaded from Hugging Face (10 GB and
+3.4 GB), because they are too large to store in this repository.
 
 First install the model code and the `hf` download tool:
 
