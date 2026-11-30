@@ -35,7 +35,7 @@ def _rgb(path: Path) -> np.ndarray:
 def hc18(root: str | Path, keep: set[str] | None = None) -> Iterator[Item]:
     """HC18 training set (999 images). root contains NNN_HC.png and NNN_HC_Annotation.png.
 
-    The annotation is a one-pixel ellipse outline, not a filled region. The fetal
+    The annotation is a thin ellipse outline, not a filled region. The fetal
     head is the convex hull of that outline (also correct for the four ellipses
     cut by the image border, which hole-filling cannot close).
     keep: optional set of image ids; other images are skipped without being read.
