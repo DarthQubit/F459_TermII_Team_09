@@ -4,7 +4,8 @@ This repository contains the code and results of a study that asks whether
 **Medical SAM3** transfers to imaging modalities it was not trained on. Medical SAM3 is
 evaluated, without any further training, on mammograms and cardiac SPECT scans with
 text, point and box prompts. It is compared with **SAM 3**, the model it was fine-tuned
-from, which serves as the reference.
+from, which serves as the reference. Two datasets from modalities it was trained on, PH2
+and HC18, are included for comparison.
 
 The study contributes three things:
 
