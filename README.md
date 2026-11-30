@@ -2,7 +2,7 @@
 
 A frozen **Medical SAM3** is tested on two kinds of images it was not trained on,
 mammograms and heart SPECT scans, with text, point and box prompts. **SAM 3** is the
-baseline.
+reference.
 
 The study contributes three things:
 
