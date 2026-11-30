@@ -1,8 +1,8 @@
 """Frozen Medical SAM3 / SAM 3 wrapper.
 
 Uses the SAM 3 code bundled in the Medical-SAM3 repository, unmodified.
-Runs on CUDA (bfloat16 autocast, as in the authors' evaluation code), and
-also on Apple MPS or CPU for small local checks.
+Runs on an M3 chip in 32-bit precision, as in the study, and also on CUDA
+(bfloat16 autocast, as in the authors' evaluation code) or CPU.
 """
 from __future__ import annotations
 
